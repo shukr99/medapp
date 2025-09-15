@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Назорати медкнижкаҳо — Веб</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div class="wrap">
+  <header><h1>Назорати дафтарчаҳои тиббӣ (веб)</h1></header>
+
+  <div id="loginBox" class="card">
+    <h3>Воридшавӣ (админ)</h3>
+    <div class="row">
+      <input id="login_user" type="text" placeholder="Номи корбар"/>
+      <input id="login_pass" type="password" placeholder="Парол"/>
+      <button id="loginBtn">Воридшавӣ</button>
+    </div>
+    <div id="loginMsg" class="muted small"></div>
+  </div>
+
+  <div id="appBox" style="display:none">
+    <div class="tabs">
+      <div class="tab active" data-tab="regBooks">1. Рег.-и медкнижкаҳо</div>
+      <div class="tab" data-tab="regConclusions">2. Рег.-и хулосаҳо</div>
+      <div class="tab" data-tab="expBooks">3. Муҳлат (медкнижка)</div>
+      <div class="tab" data-tab="expConclusions">4. Муҳлат (хулоса)</div>
+      <div style="margin-left:auto"><button id="logoutBtn" class="ghost">Баромадан</button></div>
+    </div>
+
+    <section id="regBooks" class="card view">
+      <div class="row">
+        <input id="wb_name" type="text" placeholder="Ному насаб"/>
+        <input id="wb_role" type="text" placeholder="Вазифа"/>
+        <input id="wb_org" type="text" placeholder="Муассиса"/>
+        <input id="wb_start" type="date"/>
+        <select id="wb_duration"><option value="6">6 моҳ</option><option value="12" selected>1 сол</option></select>
+        <button id="wb_add">Илова</button>
+      </div>
+      <table id="wb_table"><thead><tr><th>#</th><th>Ному насаб</th><th>Вазифа</th><th>Муассиса</th><th>Санаи оғоз</th><th>Санаи анҷом</th><th>Рӯз боқӣ</th><th>Амалиёт</th></tr></thead><tbody></tbody></table>
+    </section>
+
+    <section id="regConclusions" class="card view" style="display:none">
+      <div class="row">
+        <input id="cc_name" type="text" placeholder="Ному насаб"/>
+        <input id="cc_role" type="text" placeholder="Вазифа"/>
+        <input id="cc_org" type="text" placeholder="Муассиса"/>
+        <input id="cc_start" type="date"/>
+        <select id="cc_duration"><option value="6">6 моҳ</option><option value="12" selected>1 сол</option></select>
+        <button id="cc_add">Илова</button>
+      </div>
+      <table id="cc_table"><thead><tr><th>#</th><th>Ному насаб</th><th>Вазифа</th><th>Муассиса</th><th>Санаи оғоз</th><th>Санаи анҷом</th><th>Рӯз боқӣ</th><th>Амалиёт</th></tr></thead><tbody></tbody></table>
+    </section>
+
+    <section id="expBooks" class="card view" style="display:none">
+      <div class="row">
+        <input id="exp_org_search" type="text" placeholder="Ҷустуҷӯи муассиса..."/>
+        <button id="exp_filter">Филтр</button>
+        <button id="exp_clear">Пок намудан</button>
+      </div>
+      <table id="exp_wb_table"><thead><tr><th>#</th><th>Ному насаб</th><th>Вазифа</th><th>Муассиса</th><th>Санаи анҷом</th><th>Рӯз боқӣ</th></tr></thead><tbody></tbody></table>
+    </section>
+
+    <section id="expConclusions" class="card view" style="display:none">
+      <table id="exp_cc_table"><thead><tr><th>#</th><th>Муассиса</th><th>Санаи анҷом</th><th>Рӯз боқӣ</th></tr></thead><tbody></tbody></table>
+    </section>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

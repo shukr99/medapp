@@ -1,0 +1,17 @@
+:root{--blue:#0b69ff;--muted:#6b7280;--danger:#ff4d4f;--warn:#ffd166;--bg:#f3f6f9}
+body{font-family:Inter,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+.wrap{max-width:1100px;margin:18px auto;padding:18px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+header h1{margin:0;font-size:20px}
+.card{background:white;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(12,40,80,0.04);margin-bottom:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=text], input[type=date], select{padding:8px;border-radius:8px;border:1px solid #d9e2ef}
+button{padding:8px 10px;border-radius:8px;border:0;background:var(--blue);color:white;cursor:pointer}
+button.ghost{background:transparent;color:var(--blue);border:1px solid #cfe0ff}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+th,td{padding:8px;border:1px solid #eef2f6;text-align:left}
+th{background:#f7fbff}
+.muted{color:var(--muted);font-size:13px}
+.expired{background:rgba(255,77,79,0.12)}
+.soon{background:rgba(255,209,102,0.14)}
+.small{font-size:13px
